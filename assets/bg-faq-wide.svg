@@ -1,0 +1,13 @@
+<svg width="1600" height="640" viewBox="0 0 1600 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.88">
+    <circle cx="160" cy="152" r="74" fill="#FFB14A" fill-opacity="0.1"/>
+    <path d="M78 202C78 174.386 100.386 152 128 152H292C319.614 152 342 174.386 342 202V286C342 313.614 319.614 336 292 336H214L164 386V336H128C100.386 336 78 313.614 78 286V202Z" fill="#FFFDF8" fill-opacity="0.5" stroke="#DAC8B3" stroke-opacity="0.38" stroke-width="2"/>
+    <path d="M188 208C188 182.595 208.595 162 234 162C259.405 162 280 182.595 280 208C280 228.597 266.464 245.661 247.86 251.112C242.839 252.584 238 256.925 238 262.157V270" stroke="#FF6128" stroke-opacity="0.42" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="238" cy="296" r="10" fill="#FFB14A" fill-opacity="0.58"/>
+    <circle cx="1440" cy="164" r="84" fill="#FF6128" fill-opacity="0.08"/>
+    <path d="M1258 214C1258 186.386 1280.39 164 1308 164H1472C1499.61 164 1522 186.386 1522 214V298C1522 325.614 1499.61 348 1472 348H1436L1388 394V348H1308C1280.39 348 1258 325.614 1258 298V214Z" fill="#FFFDF8" fill-opacity="0.5" stroke="#DAC8B3" stroke-opacity="0.38" stroke-width="2"/>
+    <rect x="1302" y="214" width="122" height="16" rx="8" fill="#D5C3AE" fill-opacity="0.7"/>
+    <rect x="1302" y="244" width="156" height="16" rx="8" fill="#B09D8C" fill-opacity="0.44"/>
+    <rect x="1302" y="274" width="114" height="16" rx="8" fill="#B09D8C" fill-opacity="0.42"/>
+  </g>
+</svg>
