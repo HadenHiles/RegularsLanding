@@ -38,7 +38,7 @@ body {
 }
 
 body.menu-scrolled .topbar {
-    top: 20px;
+    top: 30px;
     border-color: rgba(255, 255, 255, 0.14);
     background: rgba(20, 19, 31, 0.9);
     box-shadow: 0 20px 42px rgba(5, 5, 9, 0.34);
