@@ -39,7 +39,6 @@ body {
 }
 
 body.menu-scrolled .topbar {
-    top: 30px;
     border-color: rgba(255, 255, 255, 0.14);
     background: rgba(20, 19, 31, 0.9);
     box-shadow: 0 20px 42px rgba(5, 5, 9, 0.34);
@@ -84,76 +83,77 @@ ul {
 }
 
 main {
-    padding-top: 97px;
+    padding-top: 72px;
 }
 
 .topbar {
     position: sticky;
-    top: 78px;
+    top: 14px;
     z-index: 20;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
     align-items: center;
-    gap: 22px;
-    margin-top: -48px;
-    padding: 12px 20px;
+    gap: 8px;
+    padding: 8px 10px 8px 10px;
     border-radius: 999px;
     border: 1px solid rgba(255, 255, 255, 0.09);
     background: rgba(22, 21, 33, 0.78);
     backdrop-filter: blur(14px);
     box-shadow: 0 18px 36px rgba(7, 7, 12, 0.22);
-    transition: top 220ms ease, background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
 .menu-logo {
-    --logo-scale: 1;
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    width: 188px;
-    height: 188px;
-    padding: 8px;
-    transform: translate(-50%, -50%) scale(var(--logo-scale));
-    transform-origin: center;
-    border-radius: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    background: rgba(255, 255, 255, 0.07);
-    box-shadow: 0 18px 36px rgba(8, 8, 14, 0.3);
-    transition: transform 220ms ease;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    border-radius: 11px;
+    overflow: hidden;
+    transition: opacity 150ms ease;
 }
 
-body.menu-scrolled .menu-logo {
-    --logo-scale: 0.75;
+.menu-logo:hover {
+    opacity: 0.88;
 }
 
 .menu-logo img {
     width: 100%;
     height: 100%;
-    border-radius: 14px;
     object-fit: cover;
+    border-radius: 11px;
 }
 
 .nav {
     display: inline-flex;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 4px;
     align-items: center;
     color: rgba(255, 247, 238, 0.82);
     font-size: 0.93rem;
 }
 
-.nav-left {
-    justify-content: flex-end;
-    padding-right: 112px;
+.nav-links {
+    flex: 1;
+    justify-content: center;
+    gap: 2px;
 }
 
-.nav-right {
-    justify-content: flex-start;
-    padding-left: 112px;
+.nav-links a {
+    padding: 6px 11px;
+    border-radius: 999px;
+    transition: background 150ms ease, color 150ms ease;
 }
 
-.nav-right .button {
-    margin-left: 4px;
+.nav-links a:hover {
+    background: rgba(255, 255, 255, 0.07);
+    color: #ffd2a4;
+}
+
+.nav-actions {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
 }
 
 .nav a:hover,
@@ -223,10 +223,10 @@ body.menu-scrolled .menu-logo {
     content: "";
     position: absolute;
     left: 50%;
-    /* reach up behind page-shell padding (14px) + main padding (97px) + a little extra */
-    top: calc(-14px - 97px - 20px);
+    /* reach up behind page-shell padding (14px) + main padding (72px) + a little extra */
+    top: calc(-14px - 72px - 16px);
     width: 100vw;
-    height: calc(100% + 14px + 97px + 20px + 112px);
+    height: calc(100% + 14px + 72px + 16px + 86px);
     margin-left: -50vw;
     background-image:
         linear-gradient(180deg, rgba(18, 18, 28, 0.22) 0%, rgba(18, 18, 28, 0.08) 58%, rgba(253, 245, 234, 0.92) 100%),
@@ -877,15 +877,11 @@ body.menu-scrolled .menu-logo {
 @media (max-width: 1080px) {
 
     main {
-        padding-top: 81px;
+        padding-top: 68px;
     }
 
-    .nav-left {
-        padding-right: 88px;
-    }
-
-    .nav-right {
-        padding-left: 88px;
+    .nav-links {
+        gap: 0;
     }
 
     .hero,
@@ -929,26 +925,14 @@ body.menu-scrolled .menu-logo {
 
     .topbar {
         position: relative;
-        grid-template-columns: 1fr;
-        gap: 12px;
-        padding: 94px 14px 14px;
-        justify-content: center;
-        border-radius: 28px;
+        gap: 10px;
+        padding: 8px 10px;
+        justify-content: space-between;
+        border-radius: 22px;
     }
 
-    .menu-logo {
-        top: 0;
-        width: 132px;
-        height: 132px;
-        transform: translate(-50%, -36%) scale(var(--logo-scale));
-    }
-
-    .nav,
-    .nav-left,
-    .nav-right {
-        justify-content: center;
-        padding-left: 0;
-        padding-right: 0;
+    .nav-links {
+        display: none;
     }
 
     .section {
@@ -956,7 +940,7 @@ body.menu-scrolled .menu-logo {
     }
 
     main {
-        padding-top: 49px;
+        padding-top: 24px;
     }
 
     .hero {
